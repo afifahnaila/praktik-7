@@ -1,0 +1,190 @@
+/* File: src/App.css */
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.App > p {
+  text-align: center;
+  color: #7f8c8d;
+  margin-bottom: 3rem;
+}
+
+/* Common Styles */
+.btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-primary { background-color: #3498db; color: white; }
+.btn-secondary { background-color: #95a5a6; color: white; }
+.btn-warning { background-color: #f39c12; color: white; }
+.btn-danger { background-color: #e74c3c; color: white; }
+.btn-sm { padding: 0.25rem 0.5rem; font-size: 0.875rem; }
+
+.spinner {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #3498db;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-state, .error-state, .empty-state {
+  text-align: center;
+  padding: 2rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+.error-state {
+  background-color: #fee;
+  color: #c0392b;
+  border: 1px solid #fab;
+}
+
+/* Demo Containers */
+.basic-fetching-demo, .advanced-fetching-demo, .crud-demo {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+h2 { border-bottom: 2px solid #eee; padding-bottom: 0.5rem; margin-top: 0; }
+
+/* Control Buttons */
+.control-buttons {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+/* Grids */
+.posts-grid, .users-grid, .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.post-card, .user-card, .stat-card {
+  border: 1px solid #eee;
+  padding: 1rem;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.user-card { cursor: pointer; transition: all 0.2s; }
+.user-card:hover { transform: translateY(-2px); box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+.user-card.active { border-color: #3498db; background-color: #ebf5fb; }
+
+/* Advanced Fetching Specifics */
+.search-section {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.search-input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.posts-section {
+  margin-top: 2rem;
+  border-top: 1px solid #eee;
+  padding-top: 1rem;
+}
+
+.stat-card {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-number { font-size: 2rem; font-weight: bold; color: #3498db; }
+.stat-label { color: #7f8c8d; }
+
+/* CRUD Demo Specifics */
+.todo-form-section {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.todo-form {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.form-group { flex: 1; min-width: 200px; }
+.form-input { width: 100%; padding: 0.5rem; border: 1px solid #ccc; border-radius: 4px; }
+.checkbox-group { flex: 0; white-space: nowrap; padding-bottom: 0.5rem; }
+.form-buttons { display: flex; gap: 0.5rem; }
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.todos-list { display: flex; flex-direction: column; gap: 1rem; }
+
+.todo-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  border-left: 4px solid #f39c12;
+}
+
+.todo-card.completed { border-left-color: #27ae60; background-color: #f9f9f9; opacity: 0.8; }
+.todo-card.completed h4 { text-decoration: line-through; color: #7f8c8d; }
+
+.todo-actions { display: flex; gap: 0.5rem; }
+.api-info {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #666;
+  background: #e8f6f3;
+  padding: 1rem;
+  border-radius: 4px;
+}
